@@ -1,6 +1,6 @@
 # 2026 충청남도 임신 출산 육아 서비스 에이전트 설계안
 
-참고자료를 기준으로 보면 1차 프로젝트는 음성 모델, 2차는 LLM 답변·프롬프트 최적화, 3차는 LangChain·RAG 기반 맞춤형 AI 시스템으로 이어집니다. 따라서 1차부터 완성형 챗봇을 만들기보다, 최종 육아지원 에이전트의 핵심 기반을 작품으로 완결하는 방향이 적합합니다. :codex-file-citation{path="C:/Users/simple/Downloads/AI Perso 과정.xlsx" purpose="source" artifact_kind="workbook" sheet="과정별_시간배정" range="A83:H85"} :codex-file-citation{path="C:/Users/simple/Downloads/AI Perso 과정.xlsx" purpose="source" artifact_kind="workbook" sheet="시트12" range="B10:F24"}
+참고자료를 기준으로 보면 1차 프로젝트는 음성 모델, 2차는 LLM 답변·프롬프트 최적화, 3차는 LangChain·RAG 기반 맞춤형 AI 시스템으로 이어집니다. 따라서 1차부터 완성형 챗봇을 만들기보다, 최종 육아지원 에이전트의 핵심 기반을 작품으로 완결하는 방향이 적합합니다.
 
 ## 전체 프로젝트 로드맵
 
